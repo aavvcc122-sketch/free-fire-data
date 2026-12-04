@@ -1,0 +1,146 @@
+{
+  "sanity": "0xfab11baf",
+  "version": 31,
+  "file_size": 56970552,
+  "sections": {
+    "stringLiteral": {
+      "offset": 256,
+      "size": 408072
+    },
+    "stringLiteralData": {
+      "offset": 408328,
+      "size": 1594036
+    },
+    "string": {
+      "offset": 2002364,
+      "size": 16048368
+    },
+    "events": {
+      "offset": 18050732,
+      "size": 5016
+    },
+    "properties": {
+      "offset": 18055748,
+      "size": 518380
+    },
+    "methods": {
+      "offset": 18574128,
+      "size": 13453160
+    },
+    "parameterDefaultValues": {
+      "offset": 32027288,
+      "size": 155088
+    },
+    "fieldDefaultValues": {
+      "offset": 32182376,
+      "size": 2707392
+    },
+    "fieldAndParameterDefaultValueData": {
+      "offset": 34889772,
+      "size": 3458612
+    },
+    "fieldMarshaledSizes": {
+      "offset": 38348384,
+      "size": 278412
+    },
+    "parameters": {
+      "offset": 38626796,
+      "size": 3342492
+    },
+    "fields": {
+      "offset": 41969288,
+      "size": 5707692
+    },
+    "genericParameters": {
+      "offset": 47676980,
+      "size": 32256
+    },
+    "genericParameterConstraints": {
+      "offset": 47709236,
+      "size": 2704
+    },
+    "genericContainers": {
+      "offset": 47711940,
+      "size": 27104
+    },
+    "nestedTypes": {
+      "offset": 47739044,
+      "size": 48124
+    },
+    "interfaces": {
+      "offset": 47787168,
+      "size": 34296
+    },
+    "vtableMethods": {
+      "offset": 47821464,
+      "size": 3038948
+    },
+    "interfaceOffsets": {
+      "offset": 50860412,
+      "size": 311432
+    },
+    "typeDefinitions": {
+      "offset": 51171844,
+      "size": 3839176
+    },
+    "images": {
+      "offset": 55011020,
+      "size": 2240
+    },
+    "assemblies": {
+      "offset": 55013260,
+      "size": 3584
+    },
+    "fieldRefs": {
+      "offset": 55016844,
+      "size": 8536
+    },
+    "referencedAssemblies": {
+      "offset": 55025380,
+      "size": 1256
+    },
+    "attributeData": {
+      "offset": 55026636,
+      "size": 1198164
+    },
+    "attributeDataRange": {
+      "offset": 56224800,
+      "size": 679176
+    },
+    "unresolvedVirtualCallParameterTypes": {
+      "offset": 56903976,
+      "size": 35372
+    },
+    "unresolvedVirtualCallParameterRanges": {
+      "offset": 56939348,
+      "size": 22432
+    },
+    "windowsRuntimeTypeNames": {
+      "offset": 56961780,
+      "size": 0
+    },
+    "windowsRuntimeStrings": {
+      "offset": 56961780,
+      "size": 0
+    },
+    "exportedTypeDefinitions": {
+      "offset": 56961780,
+      "size": 8772
+    }
+  },
+  "assemblies": 56,
+  "types": 43627,
+  "methods": 336329,
+  "fields": 475641,
+  "properties": 25919,
+  "events": 209,
+  "string_literals": 51009,
+  "string_heap_strings": 578575,
+  "namespaces": 298,
+  "urls": 70,
+  "domains": 41,
+  "entry_points": [
+    4294967295
+  ],
+  "empty_type_names": 0
+}
